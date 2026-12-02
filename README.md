@@ -1,27 +1,31 @@
-# Eclipse OS
+# Paradise OS
 
-A home screen for Google TV / Android TV. Nothing on the TV is deleted, and there is a kill switch to go back to the normal Google TV home at any time.
+A home screen for Google TV / Android TV: a sunset-beach scene with clear glass app tiles. Nothing on the TV is deleted, and there is a kill switch to go back to the normal Google TV home at any time.
 
-**Download:** [EclipseOS.apk (latest)](https://github.com/wracksz/eclipse-os/releases/latest/download/EclipseOS.apk)
+*(Formerly Eclipse OS. Old download links keep working.)*
+
+**Download:** [ParadiseOS.apk (latest)](https://github.com/wracksz/paradise-os/releases/latest/download/ParadiseOS.apk)
 
 ## 1. Install the app
 
 1. On the TV, install **Downloader** (by AFTVnews) from the Google Play Store.
-2. Open Downloader and enter the Eclipse OS code (or this link):
-   `https://github.com/wracksz/eclipse-os/releases/latest/download/EclipseOS.apk`
+2. Open Downloader and enter the Paradise OS code (or this link):
+   `https://github.com/wracksz/paradise-os/releases/latest/download/ParadiseOS.apk`
 3. When Android asks, allow Downloader to **install unknown apps**, then choose **Install**.
-4. Open **Eclipse OS** from the TV's apps list.
+4. Open **Paradise OS** from the TV's apps list.
 
 ## 2. Make it the home screen
 
-Eclipse opens a **Home Screen Setup** page the first time. Choose **Full Replace & Debloat**:
+Paradise opens a **Home Screen Setup** page the first time. Choose **Full Replace & Debloat**:
 
 1. Press **Turn on debugging** and follow the steps:
    Settings → System → About → click **Android TV OS build** 7 times, then
    Settings → System → Developer options → turn on **USB debugging**.
 2. Come back and press **Full Replace**.
-3. The TV asks **"Allow debugging?"** — tick **Always allow**, then **Allow**.
-4. Done: the Home button now opens Eclipse OS.
+3. The TV asks **"Allow debugging?"** — first tick **Always allow from this computer**, then **Allow**.
+4. Done: the Home button now opens Paradise OS.
+
+If it doesn't finish, press **Details** on that screen and send a photo of it — it shows each step and where it stopped.
 
 The checklist shows each app that will be switched off and what you lose. Apps are only switched off, never uninstalled.
 
@@ -30,17 +34,18 @@ The checklist shows each app that will be switched off and what you lose. Apps a
 ## 3. Going back (kill switch)
 
 Launcher Settings → **Kill switch: back to Google TV**.
-This turns the Google TV home (and everything Eclipse switched off) back on and gives it the Home button. Eclipse stays installed as a normal app; remove it from Settings → Apps if you want.
+This turns the Google TV home (and everything Paradise switched off) back on and gives it the Home button. Paradise stays installed as a normal app; remove it from Settings → Apps if you want.
 
 If debugging was turned off since, the kill switch shows the exact Settings screen to press **Enable** by hand.
 
 ## Tips
 
 - Hold **OK** on any app for options: favorite, move, rename, hide, categories, uninstall.
-- **Launcher Settings** (red button, top right) = Eclipse's own options. **Android** (grey button) = the TV's normal settings.
+- **Launcher Settings** (orange button, top right) = Paradise's own options. **Android** (grey button) = the TV's normal settings.
+- **Performance** mode is on by default; scrolling stays smooth either way.
 
 ## Tested on
 
-TCL Google TV (Android 12). Other brands (Sony, Hisense, Philips, Chromecast with Google TV) should work but haven't been tested yet.
+TCL Google TV (Android 12). Other brands (Sony, Hisense, Philips, onn, Chromecast with Google TV) should work but haven't been fully tested yet.
 
 Inter typeface © 2020 The Inter Project Authors, SIL Open Font License 1.1.
